@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="service_description">FocusLock blocks the apps you choose during your focus hours.</string>
+</resources>
